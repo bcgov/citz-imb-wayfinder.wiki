@@ -1,1 +1,1 @@
-Welcome to the citz-imb-wayfinder wiki!
+Welcome to the citz-imb-wayfinder wiki! You'll find the relevant links within the "Pages" sidebar. 
