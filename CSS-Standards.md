@@ -7,8 +7,20 @@ All CSS utilized will follow the standards accordant with BC Dev Specs.
 ## Style Guide / Branding
 * [Airbnb Style Guide](https://airbnb.io/javascript/react/)
 * [BC Dev Spec](https://developer.gov.bc.ca/Design-System)
-⋅⋅* [typography](https://developer.gov.bc.ca/Design-System/Typography)
-⋅⋅* [components](https://developer.gov.bc.ca/components)
-⋅⋅* [colour palette](https://developer.gov.bc.ca/Design-System/Colour-Palette)
+  * [Typography](https://developer.gov.bc.ca/Design-System/Typography)
+  * [Components](https://developer.gov.bc.ca/components)
+  * [Colour Palette](https://developer.gov.bc.ca/Design-System/Colour-Palette)
+
+## Using Emotion.js
+lorem ipsum here~!
+```javascript
+example code here!
+```
+
+## Using MUI
+lorem ipsum here~!
+```javascript
+example code here!
+```
 
 More To Come!
