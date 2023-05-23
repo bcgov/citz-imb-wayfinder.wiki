@@ -1,6 +1,4 @@
-#Platform Architecture: 
- 
-
+# Platform Architecture: 
 ## Frontend:
 * [Node.js](https://nodejs.org/en)
 * [Vite](https://vitejs.dev/)
