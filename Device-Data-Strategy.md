@@ -11,6 +11,8 @@ The primary objectives of the Wayfinder application are:
 - Ensure the privacy and security of user data by not capturing personally identifying information.
 - Gather event reports from users for further analysis and improvement.
 
+***
+
 ### 2. Data Collection and Storage
 
 #### Modes: Locate Office, Find Service, Report Event
@@ -19,7 +21,7 @@ The primary objectives of the Wayfinder application are:
 
 To support the objectives mentioned above, the Wayfinder application will collect the following data:
 
-#### Find an Office
+#### 1. Find an Office
 
 This view will send analytic data in the form of:
 
@@ -29,7 +31,7 @@ This view will send analytic data in the form of:
 - Frequency of Requests from this device
 - Frequency of Requests in total
 
-#### Find BC Services
+#### 2. Find BC Services
 
 This view will send analytic data in the form of:
 
@@ -40,7 +42,7 @@ This view will send analytic data in the form of:
 - Frequency of Requests from this device
 - Frequency of Requests in total
 
-#### Report Event
+#### 3. Report Event
 
 This view will send analytic data in the form of:
 
@@ -53,6 +55,9 @@ This view will send analytic data in the form of:
 
 The data collected by the application will be securely stored on a government server, adhering to best practices for data storage and protection.
 
+
+***
+
 ### 3. Data Governance and Privacy
 
 To ensure data governance and privacy, the following measures will be implemented:
@@ -61,6 +66,8 @@ To ensure data governance and privacy, the following measures will be implemente
 - Compliance with relevant data protection and privacy regulations, such as the General Data Protection Regulation (GDPR) and applicable local laws.
 - Regular data audits and reviews to ensure compliance and data integrity.
 - Data will be standardized and validated as much as possible to ensure accuracy and avoid junk data (resulting in junk analytics).
+
+***
 
 ### 4. Data Analysis and Utilization
 
@@ -71,26 +78,32 @@ The collected data will be analyzed and utilized for the following purposes:
 - Identify trends and patterns in user behavior to improve service outreach.
 - Evaluate and prioritize feature enhancements based on user feedback and event reports.
 
-Data analysis techniques, such as statistical analysis and machine learning algorithms, may be employed to derive insights and drive application improvements. Though the data is sourced from citizens, it is not
+Data analysis techniques, such as statistical analysis and machine learning algorithms, may be employed to derive insights and drive application improvements. Though the data is sourced from citizens, it does not contain any personal information. Note: The citizen may elect to submit their phone number along with the report they have filled out on the "Report An Event" page. This is optional.
+
+***
 
 ### 5. Infrastructure and Resources
 
 To support the data strategy, the following infrastructure and resources will be required:
 
 - A secure server or cloud-based storage solution to store the collected data.
-- Data analysis tools and technologies for processing and extracting insights from the collected data.
+- Data analysis tools and technologies for processing and extracting insights from the collected data. (PowerBI)
 - Adequate computing resources to handle data processing and analysis tasks.
 - Skilled personnel responsible for managing and analyzing the data.
+
+***
 
 ## 6. Data Security and Risk Management
 
 To ensure data security and mitigate risks, the following measures will be implemented:
 
-- Data is anonymized
+- Data is anonymized.
 - Secure transmission of data from the application to the server using encryption protocols.
 - Implementing access controls and authentication mechanisms to restrict unauthorized access.
 - Regular security assessments and updates to address emerging threats and vulnerabilities.
 - Disaster recovery and backup procedures to prevent data loss.
+
+***
 
 ## 7. Integration with Existing Systems
 
@@ -98,6 +111,8 @@ The Wayfinder application's data strategy will integrate with the existing IT in
 
 - Ensure compatibility with the existing back-end systems responsible for retrieving ServiceBC location data.
 - Consider existing data management and governance practices to maintain consistency and coherence.
+
+***
 
 ## 8. Implementation Plan and Timelines
 
