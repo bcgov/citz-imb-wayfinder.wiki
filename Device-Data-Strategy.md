@@ -134,7 +134,7 @@ Who is using the data?
 - The Government of British Columbia.
 
 What data is being utilized?
-- Various user actions regarding search queries for BC services, mentioned above. Analytics regarding user location at time of search, distance from user to location, and frequency of search will be utilized to assist the Government of British Columbia.
+- User actions regarding search queries for BC services, mentioned above. Analytics regarding user location at time of search, distance from user to location, and frequency of search will be utilized to assist the Government of British Columbia.
 
 Where is the data stored?
 - The data is being stored on a protected government analytic endpoint.
@@ -143,4 +143,4 @@ Why is the data being gathered?
 - To assist the Government Of British Columbia in informing future decisions regarding service outreach.
 
 How is the data being gathered?
-- Various user actions automatically log analytic points for submission to our analytic endpoint.
+- User actions regarding queries or reports automatically log analytic points for submission to our analytic endpoint.
