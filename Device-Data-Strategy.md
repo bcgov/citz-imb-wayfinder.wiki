@@ -124,3 +124,23 @@ The Wayfinder application is currently able to accept user submitted reports. By
 - Report by Location of use    (Distance to service office)
 - Report by Frequency of use   (How often do they use the application?)
 - Report by Event Type         (What kind of event was reported?)
+
+
+***
+
+## 9. Summary
+
+Who is using the data?
+- The Government of British Columbia.
+
+What data is being utilized?
+- Various user actions regarding search queries for BC services, mentioned above. Analytics regarding user location at time of search, distance from user to location, and frequency of search will be utilized to assist the Government of British Columbia.
+
+Where is the data stored?
+- The data is being stored on a protected government analytic endpoint.
+
+Why is the data being gathered?
+- To assist the Government Of British Columbia in informing future decisions regarding service outreach.
+
+How is the data being gathered?
+- Various user actions automatically log analytic points for submission to our analytic endpoint.
