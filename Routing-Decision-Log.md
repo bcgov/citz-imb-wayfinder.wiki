@@ -12,6 +12,6 @@ Unfortunately, given our project timelines, we were not able to implement in-app
 As to why we didn't choose the other methods:
 both Google Directions and Mapbox Directions require an API key, and signing up for their services. They both offer limited free tiers, but without provisioning a specific budget in advance, it seems wiser to use an internal solution and available resources. Also, having an internal server to provide the data would assist in retaining that specific analytic data, rather than just exporting the request to mapbox/google.
 
-#### Note: The routing data must be served from outside of the device, as the size of the file is typically at least 50gb.
+#### Note: The routing data must be served from outside of the device, as the size of the file (.stxxl) is typically at least 5gb.
 
 
