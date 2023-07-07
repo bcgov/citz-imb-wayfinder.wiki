@@ -7,7 +7,7 @@
 - _Google Directions API_
 
 ### Chosen Method: None
-Unfortunately, given our project timelines, we were not able to implement in-app location routing. Our ideal strategy going forward would be to create an internal OpenStreetRoutingMachine server with appropriate resource capacity to be able to store the master-routing file, as well as return HTTP requests containing the individualized route data from "user" to "location". That solution is ideal because it doesn't require an external subscription/ Unfortunately, initializing our own OpenStreetRoutingMachine server and integrating it is likely outside of our timeline. It is readily possible, though.
+Unfortunately, given our project timelines, we were not able to implement in-app location routing. Our ideal strategy going forward would be to create an internal OpenStreetRoutingMachine server through docker, with appropriate resource capacity to be able to store the master-routing file as well as return HTTP requests containing the individualized route data from "user" to "location". That solution is ideal because it doesn't require an external subscription/ Unfortunately, initializing our own OpenStreetRoutingMachine server and integrating it is likely outside of our timeline. It is readily possible, though.
 
 We attempted to find a simpler solution to provide a base level of routing (for example: no step-by-step direction, just a simple line from user to destination) but could not find or implement a solution within the project's time-frame.
 
