@@ -18,9 +18,11 @@ When it comes to personal computers, the support for Progressive Web Application
 
 The installation process is fast and straightforward, making it convenient for users to get started
 
-1. Select the install icon in the address bar of your browser &nbsp;&nbsp;<img src="https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/0519f919-be15-4814-a297-3304e91e898f" alt="Install Icon" />
+1. Access the Wayfinder application [here.](https://wayfinder.apps.silver.devops.gov.bc.ca/)
 
-2. Confirm your installation in the new menu shown in figure 1.
+2. Select the install icon in the address bar of your browser &nbsp;&nbsp;<img src="https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/0519f919-be15-4814-a297-3304e91e898f" alt="Install Icon" />
+
+3. Confirm your installation in the new menu shown in figure 1.
 
 <br>
 
@@ -69,18 +71,19 @@ After following these steps you will find the Wayfinder application installed on
 ## iOS Users
 iOS currently only has support for PWAs when using the Safari browser. Using the following steps you can enjoy offline functionality on your iOS device
 
-1. In Safari, click on the more options menu denoted by the <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-box-arrow-up" viewBox="0 0 16 16">
+1. Access the Wayfinder application [here.](https://wayfinder.apps.silver.devops.gov.bc.ca/)
+2. In Safari, click on the more options menu denoted by the <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-box-arrow-up" viewBox="0 0 16 16">
   <path fill-rule="evenodd" d="M3.5 6a.5.5 0 0 0-.5.5v8a.5.5 0 0 0 .5.5h9a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5h-2a.5.5 0 0 1 0-1h2A1.5 1.5 0 0 1 14 6.5v8a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 14.5v-8A1.5 1.5 0 0 1 3.5 5h2a.5.5 0 0 1 0 1h-2z"/>
   <path fill-rule="evenodd" d="M7.646.146a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1-.708.708L8.5 1.707V10.5a.5.5 0 0 1-1 0V1.707L5.354 3.854a.5.5 0 1 1-.708-.708l3-3z"/>
 </svg></span> character.
 
-2. find and click the **Add to Home Screen** option shown in figure 4.
+3. find and click the **Add to Home Screen** option shown in figure 4.
 
 <img src="https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/83bbba03-2322-406d-b4bb-f037f56c0816" alt="Home Screen" width=400 />
 
 *[figure 4. 'Add to Home Screen', Safari]*
 
-3. Confirm your installation by clicking the **Add** button shown in figure 5.
+4. Confirm your installation by clicking the **Add** button shown in figure 5.
 
 <br>
 <img src="https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/17d9f2ae-ee42-4aff-ae67-df1f2aa7178e" alt="Confirmation Screen" width=400 />
@@ -90,4 +93,10 @@ iOS currently only has support for PWAs when using the Safari browser. Using the
 <br>
 You should now find the Wayfinder Application installed to the home page of your iOS device
 
+## Seeding the Data
 
+Once the application has been installed, proceed by opening the app and carefully reviewing the End User Licensing Agreement (EULA).
+
+After completing this step, your device will have loaded all the required data, enabling the application to function seamlessly in offline mode.
+
+Congratulations! You have successfully installed Wayfinder on your device. Enjoy using the app to its fullest potential.
