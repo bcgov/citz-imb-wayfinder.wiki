@@ -94,7 +94,7 @@ iOS currently only has support for PWAs when using the Safari browser. Using the
 <br>
 You should now find the Wayfinder Application installed to the home page of your iOS device
 
-<br>
+<br> <br>
 
 ## Seeding the Data
 
