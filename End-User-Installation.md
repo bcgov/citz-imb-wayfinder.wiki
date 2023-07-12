@@ -86,12 +86,15 @@ iOS currently only has support for PWAs when using the Safari browser. Using the
 4. Confirm your installation by clicking the **Add** button shown in figure 5.
 
 <br>
+
 <img src="https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/17d9f2ae-ee42-4aff-ae67-df1f2aa7178e" alt="Confirmation Screen" width=400 />
 
 *[Figure 5. Confirmation screen]*
 
 <br>
 You should now find the Wayfinder Application installed to the home page of your iOS device
+
+<br>
 
 ## Seeding the Data
 
