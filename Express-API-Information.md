@@ -78,7 +78,7 @@ The Wayfinder application is configured to take usage data for the purpose of an
 
 ### Schemas
 
-Wayfinder uses the Mongoose package to define and enforce its schema validation. Using the defined schemas allows the Wayfinder application to gather and hold consistent data, benefiting all types of users. Users are able to submit reports through the application, as well as opt-in or opt-out of sending anonymous usage reports to help guide the development of the application. In this section of the manual, you will find the models currently being used.
+Using the defined schemas allows the Wayfinder application to gather and hold consistent data, making data management simple. Users are able to submit reports through the application, as well as opt-in or opt-out of sending anonymous usage reports. In this section of the manual, you will find the schemas being used.
 
 <br>
 
