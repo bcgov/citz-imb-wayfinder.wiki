@@ -1,5 +1,12 @@
-Welcome to the citz-imb-wayfinder wiki! You'll find the relevant links within the "Pages" sidebar. 
-A link to our application is provided [here.](https://wayfinder.apps.silver.devops.gov.bc.ca/)
+## Introduction
+
+Wayfinder is an app that assists citizens in locating the services they require while also providing accurate information about provincial service locations. Wayfinder, as opposed to relying on third-party solutions such as "Google Maps," directs users to public-facing government offices, ensuring a more reliable and relevant search experience.
+
+Wayfinder displays the user's current location on an interactive map and dynamically displays requested offices by service type, such as "Service BC" or "Hospital." Users can also search for locations based on the service they require, such as "Driver Licencing."
+
+As a Progressive Web Application (PWA), Wayfinder combines the functionality of a regular webpage with that of a native app. It can be installed on devices, allowing offline access and continuous user functionality. Wayfinder takes advantage of this offline accessibility by including a set of map data stored on the device, ensuring access even in remote areas.
+
+Wayfinder features a user-friendly interface that is easy to navigate, ensuring a seamless and efficient experience for users. As an application developed for the BC Government, Wayfinder offers distinct advantages over competitors by providing accurate and up-to-date information, serving as a reliable source of truth.
 
 # Executive Summary 
  
