@@ -1,14 +1,15 @@
 # End User Installation
 
-Welcome to Wayfinder, a progressive web application (PWA) designed to help you locate essential service locations. Whether you prefer accessing them online or downloading it directly onto your device, Wayfinder is here to assist you. 
+Welcome to Wayfinder, a progressive web application (PWA) designed to help you locate essential service locations. With full offline support, Wayfinder is here to assist you, wherever you are. 
 
-Wayfinder offers full offline capability for all devices, so you can utilize Wayfinder regardless of your internet connection. To make the most of Wayfinder's features, here are the installation steps
+A key feature of the Wayfinder application is its ability to function offline. If you find yourself without an internet connection, you will still be able to find information on locations and make reports. To make the most of Wayfinder's features, this section will cover the installation steps.
 
 Instructions covered:
 
 - [Personal Computers](#personal-computer)
 - [Android Devices](#android)
 - [iOS](#ios)
+- [Initializing Data](#initializing-data-to-the-device)
 
 <br>
 
@@ -16,88 +17,107 @@ Instructions covered:
 
 When it comes to personal computers, the support for Progressive Web Applications (PWA) may be limited. However, users can still download the Wayfinder application using Chromium-based browsers such as Google Chrome or Microsoft Edge.
 
-The installation process is fast and straightforward, making it convenient for users to get started
+### Installation
 
-1. Access the Wayfinder application [here.](https://wayfinder.apps.silver.devops.gov.bc.ca/)
+The installation process is fast and straightforward, making it convenient for users to get started.
 
-2. Select the install icon in the address bar of your browser &nbsp;&nbsp;<img src="https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/0519f919-be15-4814-a297-3304e91e898f" alt="Install Icon" />
+1. Select the install icon in the address bar of your browser. &nbsp;&nbsp;<img src=[image-4.png](https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/8bb37895-5c72-4f5a-ae89-720867a5d152) >
 
-3. Confirm your installation in the new menu shown in figure 1.
+2. Select `Install` from the new popup menu shown in Figure 1.
 
 <br>
 
-<img src="https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/998644bf-dc29-4613-af8a-92d22a54a432" width=400 alt="Installation Confirmation PC" />
+<img src=[image-5.png](https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/2d2c7287-ce3e-4d3a-897e-572e4e2038ed) width=400 alt="Installation Confirmation PC" />
 
-*[figure 1. Installation Confirmation popup]*
+*[Figure 1. Installation Confirmation Popup in Browser]*
+
+Congratulations! The Wayfinder application is now installed on your personal computer. Offering you the full functionality of the application.
+
 <br><br>
 
 ## Android Users
 
-Android devices offer a wide range of options for Progressive Web Application (PWA) support. Users can leverage the capabilities of the following browsers to access PWAs on their device.
+Android devices offer a wide range of options for Progressive Web Application (PWA) support. Users can leverage the capabilities of the following browsers to access PWAs on their device:
 
 - Mozilla Firefox
 - Google Chrome
 - Microsoft Edge
 
 <br>
-<!-- Android Installation section -->
 
 ### Installation
 Android users benefit from an easy installation process with plenty of options for browser providers.
 
 1. Access the Wayfinder application [here.](https://wayfinder.apps.silver.devops.gov.bc.ca/)
 
-2.  If you are using a browser, there is a possibility that you may receive a pop-up notification inviting you to install. Look out for this notification, which is illustrated in Figure 2.
+    *  If you are using a browser, there is a possibility that you may receive a pop-up notification inviting you to install. Look out for this notification, which is illustrated in Figure 2.
 
-<img src="https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/8afa875f-c695-4236-bfbc-e34acd23926b" alt="Installation Invite" width=400 />
+<br>
 
-*[Figure 2. Installation Invite]*
+<img src=https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/351a1dfc-b470-4fbb-9ac2-937a6558552c alt="Installation Invite" width=400 />
 
-If you do not see the installation pop-up notification or if it is not available to you, proceed to the next step
+*[Figure 2. Installation Invite Notification in Chromium Browser]*
 
-3. Click the **More settings** button.represented by either 3 vertical dots ⋮ or horizontal bars ☰ in your browser.
+<br>
 
-4. Look for the installation option within the settings menu. Refer to Figure 3 for a visual aid.
+>If you do not see the installation pop-up notification or if it is not available to you, proceed to the next step.
 
-<img src="https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/57d96537-2c23-49ba-8573-f20e51297535" alt="Installation Icons" width=400 />
+2. Click the **More Settings** button, represented by either three vertical dots ⋮ or horizontal bars ☰ in your browser.
 
-*[Figure 3. Installation icons for Microsoft Edge, Google Chrome, Mozilla Firefox]*
+3. Look for the installation option within the settings menu. Refer to Figure 3 for a visual aid.
 
-5. Start the installation process by selecting the **Add** option from the newly displayed menu.
+<img src=https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/be56e6f8-7b33-490f-86bb-48039059fc32 alt="Installation Icons" width=400 />
 
-After following these steps you will find the Wayfinder application installed on your device. 
+*[Figure 3. Installation icons for Microsoft Edge, Google Chrome, and Mozilla Firefox]*
+
+<br>
+
+4. Start the installation process by selecting the **Add** option from the newly displayed menu.
+
+<br>
+
+Congratulations! The Wayfinder application is now installed on your Android device. Offering you the full functionality of the application. 
+
 <br>
 
 ## iOS Users
-iOS currently only has support for PWAs when using the Safari browser. Using the following steps you can enjoy offline functionality on your iOS device
+For iOS, Safari is the only supported browser for using PWAs.
 
-1. Access the Wayfinder application [here.](https://wayfinder.apps.silver.devops.gov.bc.ca/)
+### Installation
 
-2. In Safari, click on the context menu icon.
+Using the following steps, you can enjoy Wayfinder's offline functionality on your iOS device.
 
-3. find and click the **Add to Home Screen** option shown in figure 4.
+1. In Safari, click on the more options menu denoted by the 
+![image](https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/326dfb42-0bf6-4eb4-ad8c-268cdef4c681)
+ character.
 
-<img src="https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/83bbba03-2322-406d-b4bb-f037f56c0816" alt="Home Screen" width=400 />
+2. Find and click the **Add to Home Screen** option shown in Figure 4.
 
-*[figure 4. 'Add to Home Screen', Safari]*
+<img src=https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/31be002a-13bc-4689-a7c7-240d45a1869b alt="Home Screen" width=400 />
 
-4. Confirm your installation by clicking the **Add** button shown in figure 5.
+*[Figure 4. 'Add to Home Screen', Safari]*
+
+<br>
+
+3. Confirm your installation by clicking the **Add** button shown in Figure 5.
+
+<br><br>
+
+<img src=https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/cc432a83-e96b-4f03-a261-eafa9c48fc7f alt="Confirmation Screen" width=400 />
+
+*[Figure 5. Confirmation Screen for Safari Browser]*
 
 <br>
 
-<img src="https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/17d9f2ae-ee42-4aff-ae67-df1f2aa7178e" alt="Confirmation Screen" width=400 />
-
-*[Figure 5. Confirmation screen]*
+Congratulations! The Wayfinder application is now installed on your iOS device. Offering you the full functionality of the application.
 
 <br>
-You should now find the Wayfinder Application installed to the home page of your iOS device
 
-<br> <br>
+## Initializing Data on the Device
 
-## Seeding the Data
+Once the application has been installed, open it and review the End User Licensing Agreement (EULA).
 
-Once the application has been installed, proceed by opening the app and carefully reviewing the End User Licensing Agreement (EULA).
+After completing this step, your device will have loaded all the required data, enabling the application to fully function in offline mode.
 
-After completing this step, your device will have loaded all the required data, enabling the application to function seamlessly in offline mode.
 
-Congratulations! You have successfully installed Wayfinder on your device. Enjoy using the app to its fullest potential.
+Congratulations! You have successfully completed the setup process for the Wayfinder application on your personal computer, Android, or iOS device. Enjoy using the app to find the information you need with full offline functionality.
