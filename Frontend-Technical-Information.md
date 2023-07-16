@@ -1,4 +1,4 @@
-# Frontend
+# Frontend Technical Information
 
 >This section of the documentation covers the technical aspects of the Wayfinder frontend, as highlighted in Figure 1.
 
