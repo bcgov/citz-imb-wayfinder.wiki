@@ -19,7 +19,7 @@ flowchart LR
 
 <br>
 
-# Getting Data Into the Database
+## Getting Data Into the Database
 
 The Wayfinder API can populate and update your database. The API has a protected endpoint, allowing you to automate this process with scripts or web scrapers. Automating this process is beneficial as it reduces the time and effort required for updates. By defining your own Extract, Transform, and Load (ETL) scripts, you can always keep the database up-to-date as new information comes in.
 
@@ -41,14 +41,14 @@ Congratulations! By following these steps, you've introduced new data to your da
  
 <br>
 
-## Seeding Data to the Application
+### Seeding Data to the Application
 Seeding is the process of populating a database (or application) with initial data to ensure the application will function properly.
 
 Seeding is done using a `GET` request on the `/locations` endpoint. Targeting this end point will return **all** location data in the database, fully populating information for the Wayfinder application. This endpoint returns a larger amount of data and should be used sparingly to minimize mobile data consumption for end users.
 
  <br>
 
-## Updating Data in the Wayfinder Application
+### Updating Data in the Wayfinder Application
 To address the concern of repeatedly sending large data sets and optimizing the Wayfinder application, the API has implemented a `POST` method on the `/api/locations` endpoint. By using this endpoint in your develoipment, you can retrieve a smaller dataset from the API, focusing on data with recent updates and avoiding downloading unchanged data. Follow these steps to send a curated set of data to the application, reducing data consumption for the end user.
 
 1. Set your request target to the `/api/locations` endpoint.
@@ -68,7 +68,7 @@ Congratulations! By following these steps you've reduced data consumption by upd
 
 <br>
 
-# Getting Data From the User
+## Getting Data From the User
 
 To guide analytics and user-submitted reports, the Wayfinder application collects usage data. Both analytics and reports use database schemas for consistency.
 
@@ -76,13 +76,13 @@ The Wayfinder application is configured to take usage data for the purpose of an
 
 <br>
 
-## Schemas
+### Schemas
 
 Wayfinder uses the Mongoose package to define and enforce its schema validation. Using the defined schemas allows the Wayfinder application to gather and hold consistent data, benefiting all types of users. Users are able to submit reports through the application, as well as opt-in or opt-out of sending anonymous usage reports to help guide the development of the application. In this section of the manual, you will find the models currently being used.
 
 <br>
 
-### Report Schema
+#### Report Schema
 
 The Report schema is designed to store and parse user-submitted reports. The model for this schema is illustrated in Figure 2.
 
@@ -108,7 +108,7 @@ type Report = {
 
 <br>
 
-### Analytic Schema
+#### Analytic Schema
 
 The analytic schema being used is as follows (Figure 3):
 
@@ -143,7 +143,7 @@ type Analytic = {
 
 <br>
 
-### Location Schema
+#### Location Schema
 The database stores all location data using the SingleLocation blueprint seen in Figure 4, making it consistent and easy to use across the application. 
 
 * **Contact**
@@ -193,24 +193,24 @@ type SingleLocation = {
 
 <br>
 
-# Authentication and Authorization
+## Authentication and Authorization
 
 Wayfinder uses Authentication and Authorization to protect the Analytical and Report data stored in MongoDB. To protect access to this valuable data, Wayfinder makes use of user accounts. To create user accounts, an administrator-level account must be used.
 
 <br>
 
-## User Accounts
+### User Accounts
 The Wayfinder application does not make use of user accounts for the end-user experience. However, accounts are created and managed for gathering and maintaining the analytical data stored within the database.
 
 <br>
 
-### Creating an account
+#### Creating an account
 
 To create a user account in the current system, there is currently no frontend interface available. However, detailed instructions and information on creating and maintaining user accounts can be found in the API's [Swagger documentation.](https://wf-api-ec1236-dev.apps.silver.devops.gov.bc.ca/api/api-docs/#/Account)
 
 <br>
 
-### Gathering data for PowerBI Reports
+#### Gathering data for PowerBI Reports
 
 Data can be collected using the Wayfinder API for analysis and event monitoring. The developers at Wayfinder make use of PowerBI for analyzing data, but any tool accepting `JSON` values and `Basic Authorization` will be compatible.
 
