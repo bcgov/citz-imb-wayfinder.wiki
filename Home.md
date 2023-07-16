@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 Wayfinder is an app that assists citizens in locating the services they require while also providing accurate information about provincial service locations. Wayfinder, as opposed to relying on third-party solutions such as "Google Maps," directs users to public-facing government offices, ensuring a more reliable and relevant search experience.
 
@@ -15,12 +15,12 @@ The Team Wayfinder Capstone seeks to contribute to the IMBs modernization effort
 
 
 
-## Project Purpose  
+# Project Purpose  
  
 Access to Government services falls into a range of categories such as information retrieval, permits, and obtaining social programs like benefits. Citizens seek access to Government services through a diverse set of channels, including web-based search engines and the Governments main web page: gov.bc.ca. Increasingly citizens use their mobile phones as their preferred channel. There are occasions when citizens are required to attend an in-person government agent through one of the over hundred ServiceBC offices located throughout the province. Locating a ServiceBC office can be challenging. Citizens may use Google Maps which may result in an unreliable address being suggested.  
 
 
-## People
+# People
 + Meghan Peebles: SCRUM/Agile Coach
 + Adam Kroon: DevOps Mentor
 + Robert Kobenter: Product Owner
