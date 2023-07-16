@@ -169,11 +169,14 @@ The Settings page contains a complete list of all the customization options avai
 | License Agreement | Button leading to the Terms and Conditions page for reference |
 
 The "Settings" view is shown below for visual reference:
+
 <br>
-<br>
-<img src= width=220px>
-<br>
+
+<img src=https://github.com/bcgov/citz-imb-wayfinder/assets/62873746/030a39bb-3b6e-45c5-8b74-977e06f1788f width=220px>
+
 *[Figure 9: Settings menu.]*
+
+<br>
 
 ## Conclusion
 In conclusion, the Wayfinder user manual has provided comprehensive guidance on utilizing the various functionality offered by the application. By following the instructions contained in this manual, you can now confidently navigate through the Wayfinder application to accomplish the following tasks
