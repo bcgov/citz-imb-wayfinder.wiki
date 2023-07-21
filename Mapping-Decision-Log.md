@@ -1,6 +1,6 @@
-# Offline Mapping Decision Log
+# Mapping Decision Log
 
-## Methods of displaying offline map data:
+## Methods of displaying map data:
 
 - _Leaflet_
 - _MapLibre GL JS_
