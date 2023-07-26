@@ -22,9 +22,6 @@ The entire development team is well-acquainted with node, and that familiarity a
 
 ***
 ### Vite
-
-Sure, here's the table in Markdown format with the requested columns:
-
 | Pros | Cons | Documentation Links |
 |------|------|--------------------|
 | + esbuild bundler is faster than Webpack used by Create-react-app <br> + Hot reload is faster (like 1/10th) <br> + plugin support developed with rollup.js in mind <br> + Server Side Rendering Support <br> + Has a PWA Plugin | - Smaller community pool since its a newer tool <br> - Harder to find support or solutions during development <br> - Limited browser support (Uses Modern ES6 Javascript features) <br> - We haven’t used this, might have a slight learning curve | https://vitejs.dev/ <br> https://vite-pwa-org.netlify.app/ |
