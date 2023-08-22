@@ -29,8 +29,9 @@ Informational Displays used for the BC Wayfinder Symposium table (Aug 2023)
 Team member bios for Capstone team Wayfinder, submitted as an English assignment
 * [Team Bios](https://github.com/bcgov/citz-imb-wayfinder/blob/main/src/documents/team-bios/TeamBios.pdf)
 
-## Powerpoint presentations
+## Powerpoint Presentations
 
+PDF copies of presentations given by Team Wayfinder
 * [Final Presentation for Symposium](https://github.com/bcgov/citz-imb-wayfinder/blob/main/src/documents/presentations/FinalPresentation.pdf)
 * [Progress Presentation for ENG-273](https://github.com/bcgov/citz-imb-wayfinder/blob/main/src/documents/presentations/ProgressPresentation.pdf)
 * [Showcase Presentation for BCGov](https://github.com/bcgov/citz-imb-wayfinder/blob/main/src/documents/presentations/WayfinderShowcase.pdf)
