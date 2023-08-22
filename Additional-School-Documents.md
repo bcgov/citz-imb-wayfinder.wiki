@@ -1,5 +1,7 @@
 # School Documents during the Capstone Semester
 
+Enclosed are the documents used by Team Wayfinder during their Capstone Semester with the Ministry of Citizen Services.
+
 ## Project Charter
 
 Project charter for BC Wayfinder in its original form at the start of semester (May 2023)
